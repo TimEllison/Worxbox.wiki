@@ -1,4 +1,4 @@
-# Welcome to WorxBox!
+# Welcome to ![WorxBox](https://dl.dropboxusercontent.com/u/67850614/worxbox.png)
 
 This is a workbox replacement for Sitecore 8.x based on Sitecore's Simple Workflow. The goal of Worxbox is to provide content authors and approvers with the ability to submit compositions of work based on Page templates and their references (through links from Page template fields and through Presentation references).
 
