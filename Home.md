@@ -1,8 +1,13 @@
 # Welcome to ![WorxBox](https://dl.dropboxusercontent.com/u/67850614/worxbox.png)
 
-This is a workbox replacement for Sitecore 8.x based on Sitecore's Simple Workflow. The goal of Worxbox is to provide content authors and approvers with the ability to submit compositions of work based on Page templates and their references (through links from Page template fields and through Presentation references).
+This is a workbox replacement for Sitecore 8.x. The goal of Worxbox is to provide content authors and approvers with the ability to submit compositions of work based on Page templates and their references (through links from Page template fields and through Presentation references).
 
 In addition, Worxbox provides an extensible filtering mechanism that provides the ability to limit the number of items displayed in the view.  Out of the box, Worxbox provides filtering based on Author.
+
+## Architecture 
+
+Worxbox seeks to adhere to Helix Architecture although admittedly I'm still learning its nuances.  The underlying architecture seeks to keep things simple and relies solely on Sitecore's assemblies.  Based on the workbox form implementation, this replaces the entire Workbox form class.  Sadly, this form wasn't written with extensibility in mind.
+
 
 ## Limitations with this version  
 
