@@ -8,6 +8,9 @@ In addition, Worxbox provides an extensible filtering mechanism that provides th
 
 Worxbox seeks to adhere to Helix Architecture although admittedly I'm still learning its nuances.  The underlying architecture seeks to keep things simple and relies solely on Sitecore's assemblies.  Based on the workbox form implementation, this replaces the entire Workbox form class.  Sadly, this form wasn't written with extensibility in mind.
 
+## Custom Filtering Capabilities  
+
+Where would the workbox be if it didn't have filtering capabilities?  WorxBox makes prodigious use of the built-in Rules Engine to provide rich filtering capabilities.  Extending filtering is greatly simplified.  If there are use cases specific to your solution, you can satisfy those needs simply by adding conditions which can then be used to enhance filtering.
 
 ## Limitations with this version  
 
